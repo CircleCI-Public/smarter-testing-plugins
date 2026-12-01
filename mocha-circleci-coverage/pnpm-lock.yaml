@@ -12,8 +12,8 @@ importers:
   .:
     dependencies:
       '@circleci/v8-coverage-collector':
-        specifier: 0.2.1174
-        version: 0.2.1174
+        specifier: 0.2.1277
+        version: 0.2.1277
     devDependencies:
       '@prettier/plugin-oxc':
         specifier: ^0.2.0
@@ -42,8 +42,8 @@ importers:
 
 packages:
 
-  '@circleci/v8-coverage-collector@0.2.1174':
-    resolution: {integrity: sha512-+reYdYNeQ/oRvN3Y6wTBY8Y9M8O9mkNb0Sx8R7ULewiiMzU/Ua5RBJb6YO8gWsN2zeCxKpquDTypZmk5h+4raw==}
+  '@circleci/v8-coverage-collector@0.2.1277':
+    resolution: {integrity: sha512-uImY5rs+cD6d/VDaZMb2+XOfSBYQBa0NbtRNg4J2UKjwqz+5TbhH3eplJqF13eU62+KRNrGiCJyhPW6iChKhmg==}
     engines: {node: '>=20.0.0'}
 
   '@emnapi/core@1.11.1':
@@ -753,7 +753,7 @@ packages:
 
 snapshots:
 
-  '@circleci/v8-coverage-collector@0.2.1174': {}
+  '@circleci/v8-coverage-collector@0.2.1277': {}
 
   '@emnapi/core@1.11.1':
     dependencies:
